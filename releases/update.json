@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "version": "1.2.0",
+  "electron": "45.7.0",
+  "notes": "Updates now install from inside the app.",
+  "package": {
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.2.0/app-1.2.0.asar.zip",
+    "sha256": "b7793ebdc5268acab08bbf4473cba1c7b310ac68a9d8b8b73c267b24116941e3",
+    "size": 3860254
+  }
+}
