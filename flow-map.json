@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "version": 1,
+  "updated": "2026-12-15",
+  "minApp": "1.1.0",
+  "notes": "MA Flow Space Flow map. Data only: names of Flow's buttons, menus and page parts, with extra names to try. Raise version on every change.",
+  "roles": {
+    "button:/new project/i": [
+      {
+        "role": "button",
+        "name": "/^\\+?\\s*(new project|create project|start a project|مشروع جديد|إنشاء مشروع)\\b/i"
+      },
+      {
+        "role": "link",
+        "name": "/new project|مشروع جديد/i"
+      }
+    ],
+    "button:More options": [
+      {
+        "role": "button",
+        "name": "/^(more options|more actions|المزيد من الخيارات|خيارات إضافية)$/i"
+      }
+    ],
+    "menuitem:Download": [
+      {
+        "role": "menuitem",
+        "name": "/^(download|تنزيل)$/i"
+      }
+    ],
+    "menuitem:/original/i": [
+      {
+        "role": "menuitem",
+        "name": "/original|الأصلي|الحجم الأصلي/i"
+      }
+    ],
+    "button:Account details": [
+      {
+        "role": "button",
+        "name": "/^(account details|تفاصيل الحساب)$/i"
+      }
+    ],
+    "button:Start generation": [
+      {
+        "role": "button",
+        "name": "/^(start generation|بدء الإنشاء)$/i"
+      }
+    ],
+    "button:Settings trigger": [
+      {
+        "role": "button",
+        "name": "/^(settings trigger|إعدادات)$/i"
+      }
+    ],
+    "textbox:Editable text": [
+      {
+        "role": "textbox",
+        "name": "/^(editable text|project name|اسم المشروع)$/i"
+      }
+    ]
+  },
+  "css": {
+    "a[href*=\"/project/\"]": [
+      "[role=link][href*=\"/project/\"]"
+    ]
+  },
+  "health": [
+    {
+      "id": "home.newProject",
+      "page": "home",
+      "label": "New project button on Flow's home page",
+      "check": {
+        "role": "button",
+        "name": "/new project/i"
+      },
+      "fix": "Click Flow > Show Flow window. If Flow shows a welcome, terms or What's new screen, finish or close it there, then click Check again. If it still shows this, use Help > Capture Flow Page for MA Studio and send the file to MA Studio."
+    },
+    {
+      "id": "project.settings",
+      "page": "project",
+      "label": "Model and settings button inside a Flow project",
+      "check": {
+        "role": "button",
+        "name": "Settings trigger"
+      },
+      "fix": "Click Flow > Show Flow window and check the project opened normally. Close any popup in Flow, then click Check again. If it still shows this, use Help > Capture Flow Page for MA Studio and send the file to MA Studio."
+    },
+    {
+      "id": "project.addMedia",
+      "page": "project",
+      "label": "Add media button inside a Flow project",
+      "check": {
+        "role": "button",
+        "name": "Add media menu"
+      },
+      "fix": "Click Flow > Show Flow window and close any popup in Flow, then click Check again. If it still shows this, use Help > Capture Flow Page for MA Studio and send the file to MA Studio."
+    }
+  ]
+}
