@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.3.0",
+  "version": "1.3.1",
   "electron": "45.7.0",
-  "notes": "Before every generation, MA Flow Space now shows how many Flow credits it will spend and your balance, and waits for Generate or Cancel.",
+  "notes": "Buttons stay quick when Flow's window gets stuck, and the app restarts a stuck Flow window by itself. Updates also close the Flow window so it starts fresh.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.3.0/app-1.3.0.asar.zip",
-    "sha256": "075a78dedec7ffb45236ed90aee72721819ef8b8afe421775d1f6fe88702cda5",
-    "size": 3785330
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.3.1/app-1.3.1.asar.zip",
+    "sha256": "74d9aa32e5409cb3da103f93ff7024cc2e66dc797bf9d0acea778c9df601f5a1",
+    "size": 3786063
   }
 }
