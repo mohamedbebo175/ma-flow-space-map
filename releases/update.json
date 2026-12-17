@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.4.1",
+  "version": "1.4.2",
   "electron": "45.7.0",
-  "notes": "The new buttons from 1.4.0 (styles, «✨ حسّن») now show right after updating. The credit check before a generation has MA Flow Space's own look. Every icon shows its name when you point at it, and a short tour explains the app (Help > App Tour opens it again).",
+  "notes": "The Gemini key box has a button that opens Google AI Studio's key page, with three short steps to make your free key. The style panel now opens beside the image node instead of over it.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.4.1/app-1.4.1.asar.zip",
-    "sha256": "e0695dcbb926497c43cd2d218d4edfe7f36349deb5a0f6f5b1f2e25856bb1e93",
-    "size": 3802325
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.4.2/app-1.4.2.asar.zip",
+    "sha256": "7250137760b821313532639ee46410ee1fbe77628ea8ad6f38206fde64480a6d",
+    "size": 3802774
   }
 }
