@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.4.2",
+  "version": "1.4.3",
   "electron": "45.7.0",
-  "notes": "The Gemini key box has a button that opens Google AI Studio's key page, with three short steps to make your free key. The style panel now opens beside the image node instead of over it.",
+  "notes": "New «✨ ابني space» button: one request lays out nodes, prompts and links for you to review; nothing is generated until you run it. Fixed: a window left open in Flow no longer blocks Generate. The prompt box is bigger, grows with the text, and ⤢ opens it in a big editor. References of cars and products keep their exact design. The credit window fits and sits in the middle of the app.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.4.2/app-1.4.2.asar.zip",
-    "sha256": "7250137760b821313532639ee46410ee1fbe77628ea8ad6f38206fde64480a6d",
-    "size": 3802774
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.4.3/app-1.4.3.asar.zip",
+    "sha256": "bd631ed1a444b7207300d83241c0b23f9b3abbd2a6d5b89f5374cd234c4655fa",
+    "size": 3807720
   }
 }
