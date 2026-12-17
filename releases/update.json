@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.4.0",
+  "version": "1.4.1",
   "electron": "45.7.0",
-  "notes": "Ready-made Nano Banana 3 styles on the Image node (24 styles in 6 sections, plus your own), and a Gemini helper: «✨ حسّن» rewrites your idea as a strong prompt and «٣ أفكار» gives 3 directions. Neither one spends Flow credits.",
+  "notes": "The new buttons from 1.4.0 (styles, «✨ حسّن») now show right after updating. The credit check before a generation has MA Flow Space's own look. Every icon shows its name when you point at it, and a short tour explains the app (Help > App Tour opens it again).",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.4.0/app-1.4.0.asar.zip",
-    "sha256": "839dca4cc4b5ea9b257c1ddb6b7cabe852640fbb70be39a1fa826e220c0dbca9",
-    "size": 3796613
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.4.1/app-1.4.1.asar.zip",
+    "sha256": "e0695dcbb926497c43cd2d218d4edfe7f36349deb5a0f6f5b1f2e25856bb1e93",
+    "size": 3802325
   }
 }
