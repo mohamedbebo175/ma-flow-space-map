@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.4.4",
+  "version": "1.4.5",
   "electron": "45.7.0",
-  "notes": "The credit window is smaller and always shows Cancel and Generate. «✨ حسّن» keeps your @Image references and the effects you ask for (like light painting), so the same car stays in the picture and the look you want stays strong. The ⤢ button that opens the prompt in a big editor is easier to see.",
+  "notes": "When you use a «✨ حسّن» or «٣ أفكار» result, your own text is kept: the ↺ button lists your earlier versions with the time, and one click brings any of them back. The credit window no longer shows a white edge around its corners.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.4.4/app-1.4.4.asar.zip",
-    "sha256": "05c8cac5aa1c40af7889ba69202cdf2f56281556eeca369bacda8f338d6a3e28",
-    "size": 3810415
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.4.5/app-1.4.5.asar.zip",
+    "sha256": "210b60361a656fb10f7bdd568c787d77db592ba17e05b066c0916ac74ae9960f",
+    "size": 3810881
   }
 }
