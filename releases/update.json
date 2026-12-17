@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.4.3",
+  "version": "1.4.4",
   "electron": "45.7.0",
-  "notes": "New «✨ ابني space» button: one request lays out nodes, prompts and links for you to review; nothing is generated until you run it. Fixed: a window left open in Flow no longer blocks Generate. The prompt box is bigger, grows with the text, and ⤢ opens it in a big editor. References of cars and products keep their exact design. The credit window fits and sits in the middle of the app.",
+  "notes": "The credit window is smaller and always shows Cancel and Generate. «✨ حسّن» keeps your @Image references and the effects you ask for (like light painting), so the same car stays in the picture and the look you want stays strong. The ⤢ button that opens the prompt in a big editor is easier to see.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.4.3/app-1.4.3.asar.zip",
-    "sha256": "bd631ed1a444b7207300d83241c0b23f9b3abbd2a6d5b89f5374cd234c4655fa",
-    "size": 3807720
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.4.4/app-1.4.4.asar.zip",
+    "sha256": "05c8cac5aa1c40af7889ba69202cdf2f56281556eeca369bacda8f338d6a3e28",
+    "size": 3810415
   }
 }
