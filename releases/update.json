@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.7.0",
+  "version": "1.8.0",
   "electron": "45.7.0",
-  "notes": "Test version with MA Flow Space's own studio, rebuilt from scratch on React Flow (looks and works as before). New: a refused link between nodes says why, the Runs panel shows the spend log (credits quoted, balance before and after), right-click two or more video nodes to join their clips into one file on your Mac (no credits), file-check notes stay on the node, and the ↺ tooltip stays by its button. Same engine, spacing, credit window and safety as 1.6.0.",
+  "notes": "Test version 1.8.0: the app tour now explains the new parts (link types, credit safety, file check, spend log, joining videos); if you saw the tour before, you get only the new steps once. A new «What's new» window shows after each update what changed, in simple Arabic, and opens again from Help > What's New. The troubleshooting page now says the truth about «Flow took too long»: Flow may still charge, so wait, and Run brings back what Flow made first.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.7.0/app-1.7.0.asar.zip",
-    "sha256": "315f4b4155ec31c19dbc6435dc3ea6addde73566686ad662c4ceb9270905d53b",
-    "size": 3868026
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.8.0/app-1.8.0.asar.zip",
+    "sha256": "78830e2326b98007735725f02ca8e7e4ec587629afc1d41b9a93c9ca7c70c457",
+    "size": 3871470
   }
 }
