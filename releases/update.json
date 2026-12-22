@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.4.5",
+  "version": "1.5.0",
   "electron": "45.7.0",
-  "notes": "When you use a «✨ حسّن» or «٣ أفكار» result, your own text is kept: the ↺ button lists your earlier versions with the time, and one click brings any of them back. The credit window no longer shows a white edge around its corners.",
+  "notes": "Safer credits: Cancel in the credit window always stops, also in Edit Object. MA Flow Space never retries a generation by itself. If Flow is still working when the app stops waiting, it tells you it may still be charged, and the next Run on that node first brings back what Flow made instead of generating again, or warns you that it can cost twice. Pressing Run twice never sends twice.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.4.5/app-1.4.5.asar.zip",
-    "sha256": "210b60361a656fb10f7bdd568c787d77db592ba17e05b066c0916ac74ae9960f",
-    "size": 3810881
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.5.0/app-1.5.0.asar.zip",
+    "sha256": "960494774e22542b8fb8090fc7981ca1cd260fa254f806b5871d659fbb62a447",
+    "size": 3812757
   }
 }
