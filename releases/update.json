@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.6.0",
+  "version": "1.7.0",
   "electron": "45.7.0",
-  "notes": "Test version with MA Flow Space's own Flow engine (built on the open flow-mcp library, with Flow's newer layout). Same steps, spacing, credit window and safety as 1.5.0. New: each file from Flow is checked before it goes on the canvas, credits are read before and after each Run with a spend log (Flow > Show Spend Log), and Flow > Join Videos joins clips with the ffmpeg on your Mac.",
+  "notes": "Test version with MA Flow Space's own studio, rebuilt from scratch on React Flow (looks and works as before). New: a refused link between nodes says why, the Runs panel shows the spend log (credits quoted, balance before and after), right-click two or more video nodes to join their clips into one file on your Mac (no credits), file-check notes stay on the node, and the ↺ tooltip stays by its button. Same engine, spacing, credit window and safety as 1.6.0.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.6.0/app-1.6.0.asar.zip",
-    "sha256": "c7ba0bfcb24d3057865f202ea1509f651d6f73e86551ccdc0c4b2080d198aa9f",
-    "size": 3868136
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.7.0/app-1.7.0.asar.zip",
+    "sha256": "315f4b4155ec31c19dbc6435dc3ea6addde73566686ad662c4ceb9270905d53b",
+    "size": 3868026
   }
 }
