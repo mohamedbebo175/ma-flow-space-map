@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.5.0",
+  "version": "1.6.0",
   "electron": "45.7.0",
-  "notes": "Safer credits: Cancel in the credit window always stops, also in Edit Object. MA Flow Space never retries a generation by itself. If Flow is still working when the app stops waiting, it tells you it may still be charged, and the next Run on that node first brings back what Flow made instead of generating again, or warns you that it can cost twice. Pressing Run twice never sends twice.",
+  "notes": "Test version with MA Flow Space's own Flow engine (built on the open flow-mcp library, with Flow's newer layout). Same steps, spacing, credit window and safety as 1.5.0. New: each file from Flow is checked before it goes on the canvas, credits are read before and after each Run with a spend log (Flow > Show Spend Log), and Flow > Join Videos joins clips with the ffmpeg on your Mac.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.5.0/app-1.5.0.asar.zip",
-    "sha256": "960494774e22542b8fb8090fc7981ca1cd260fa254f806b5871d659fbb62a447",
-    "size": 3812757
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.6.0/app-1.6.0.asar.zip",
+    "sha256": "c7ba0bfcb24d3057865f202ea1509f651d6f73e86551ccdc0c4b2080d198aa9f",
+    "size": 3868136
   }
 }
