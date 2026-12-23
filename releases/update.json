@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.8.0",
+  "version": "1.8.1",
   "electron": "45.7.0",
-  "notes": "Test version 1.8.0: the app tour now explains the new parts (link types, credit safety, file check, spend log, joining videos); if you saw the tour before, you get only the new steps once. A new «What's new» window shows after each update what changed, in simple Arabic, and opens again from Help > What's New. The troubleshooting page now says the truth about «Flow took too long»: Flow may still charge, so wait, and Run brings back what Flow made first.",
+  "notes": "Test version 1.8.1: Stop and Cancel now say what really happened. Stop before a generation is sent sends nothing and skips the credit window; a cancel shows as a calm grey note, not a red error. If something was already sent, Flow finishes it and it is charged. The Flow library shows a small picture of each file. The What's new window is now all in Arabic.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.8.0/app-1.8.0.asar.zip",
-    "sha256": "78830e2326b98007735725f02ca8e7e4ec587629afc1d41b9a93c9ca7c70c457",
-    "size": 3871470
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.8.1/app-1.8.1.asar.zip",
+    "sha256": "4509a6b51a8d3fd1cf83018ac53605283df8ada74396bb7c457322c019d9ad7d",
+    "size": 3873143
   }
 }
