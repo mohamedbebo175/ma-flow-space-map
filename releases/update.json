@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.9.1",
+  "version": "1.9.2",
   "electron": "45.7.0",
-  "notes": "1.9.1: You can replace the picture in an Upload node: a Replace button on the picture and above the node, or drop a new file on it. The node and its links stay, and the new file uploads to Flow by itself.",
+  "notes": "1.9.2: The assistant has a character: it floats on the canvas, greets you, focuses while you type, works and waits with you while Flow generates, celebrates when it finishes, offers help when a node fails, and sleeps when the app sits idle. Click it to open the side chat, which answers in Arabic and changes the canvas only when you press Apply, with one-step undo. Scroll or two fingers on the trackpad now move the canvas in every direction; pinch or Command + scroll zooms.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.9.1/app-1.9.1.asar.zip",
-    "sha256": "ca4d7dd13d5ee1a0d85d8413186e7f00a6adae3c0bc42fa13aacf492d7f9fd9c",
-    "size": 3882577
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.9.2/app-1.9.2.asar.zip",
+    "sha256": "c44c75fc3843c9e407e673998d235932559374919b59c9eec4eb3a639564cd07",
+    "size": 4138571
   }
 }
