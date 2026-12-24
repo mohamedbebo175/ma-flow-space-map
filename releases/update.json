@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.8.1",
+  "version": "1.9.0",
   "electron": "45.7.0",
-  "notes": "Test version 1.8.1: Stop and Cancel now say what really happened. Stop before a generation is sent sends nothing and skips the credit window; a cancel shows as a calm grey note, not a red error. If something was already sent, Flow finishes it and it is charged. The Flow library shows a small picture of each file. The What's new window is now all in Arabic.",
+  "notes": "1.9.0: Build a space now asks for the Flow project first (pick one or make a new one). The builder knows every node, including Upload: pictures you bring get an empty upload box with a hint instead of being generated again. A picture-or-description input works with either, and the run stops before Flow if both are empty. The app checks each plan against its rules and has Gemini fix it once. Includes the 1.8.2 fix: updates keep your spaces, and Help can bring old spaces back.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.8.1/app-1.8.1.asar.zip",
-    "sha256": "4509a6b51a8d3fd1cf83018ac53605283df8ada74396bb7c457322c019d9ad7d",
-    "size": 3873143
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.9.0/app-1.9.0.asar.zip",
+    "sha256": "4486b23e7ff76861bbffe212bd08331fb6beaf973bc0bacae5d28876572c3228",
+    "size": 3881336
   }
 }
