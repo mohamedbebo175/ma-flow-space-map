@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.10.2",
+  "version": "1.11.0",
   "electron": "45.7.0",
-  "notes": "1.10.2: The side chat now keeps the links it builds: it understood nodes only by their inner ids, and Gemini often names them by their labels, so every link was dropped. It also uses a stronger Gemini model while building on the canvas, and tells you under its proposal if a node would be left unconnected. Help > What's New and App Tour now open from the start screen too.",
+  "notes": "الصور اللي ليها نفس الموديل والمقاس بتتعمل مع بعض في طلب واحد لوكيل فلو (أسرع بكتير)، وكل نود بيفضل بإعداداته، وزرار «الصور مع بعض» في الإعدادات. والتحميل بقى أسرع.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.10.2/app-1.10.2.asar.zip",
-    "sha256": "0095943df34b7b2648b3145b2cb2508138d5bb7affc268faf88ded3bf55f70df",
-    "size": 4152954
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.11.0/app-1.11.0.asar.zip",
+    "sha256": "9530871e7dc84700d9af2521bfc5a106fa23a0d164a8e1587ec15e8f5c77f131",
+    "size": 4157715
   }
 }
