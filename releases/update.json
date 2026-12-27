@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.11.3",
+  "version": "1.11.4",
   "electron": "45.7.0",
-  "notes": "المساعد بقى بيستخدم أقوى موديل جيميناي مفتوح لمفتاحك، ولو الرد جه مقطوع بيسأل تاني من موديل تاني، وبيفكّر أسرع، وبيظهر عدد الثواني وانت مستني.",
+  "notes": "البرنامج أسرع: الموديل الزحمة بيتساب، والمساعد بيوصّل كل برومبت بنود لوحده، والنودات اللي بتشغّلها ورا بعض بتروح لفلو في طلب واحد، ولو نقل الصور للمجموعة وقف بتنزل واحدة واحدة.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.11.3/app-1.11.3.asar.zip",
-    "sha256": "308a7aa38afba5190bddc45c4b325d9bdfa7461dcd683455bf3aaa55693e1bb0",
-    "size": 4163005
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.11.4/app-1.11.4.asar.zip",
+    "sha256": "58838711de7c33bbf6f28c70923679129c4d38a8a641511fb7a603309e9e7605",
+    "size": 4164144
   }
 }
