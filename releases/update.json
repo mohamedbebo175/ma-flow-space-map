@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.11.1",
+  "version": "1.11.2",
   "electron": "45.7.0",
-  "notes": "نود الصورة اللي مفيهاش برومبت بتتشال قبل الإرسال والباقي يكمّل، وجيميناي اللي المساعد بيضيفها فاضية بتاخد طلبك كتعليمات، و«ساعدني» بقى أسرع، والتحميل أسرع.",
+  "notes": "الصور اللي فلو رسمها مع بعض بتوصل للنودات حتى لو شريط الصورة اتأخر، و«ساعدني» مابقتش بتقفل الشات، ورد المساعد مبني على السبب الحقيقي وبالعربي.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.11.1/app-1.11.1.asar.zip",
-    "sha256": "3603734dd7f6f86dc062776aacbf228227c3df5ad4ad6b0065273935f99c383d",
-    "size": 4159084
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.11.2/app-1.11.2.asar.zip",
+    "sha256": "6851f75a357255874b940d1eff7afcf01e186199afb19f1be9e052d845e330fc",
+    "size": 4160530
   }
 }
