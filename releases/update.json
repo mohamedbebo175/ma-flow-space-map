@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.11.2",
+  "version": "1.11.3",
   "electron": "45.7.0",
-  "notes": "الصور اللي فلو رسمها مع بعض بتوصل للنودات حتى لو شريط الصورة اتأخر، و«ساعدني» مابقتش بتقفل الشات، ورد المساعد مبني على السبب الحقيقي وبالعربي.",
+  "notes": "المساعد بقى بيستخدم أقوى موديل جيميناي مفتوح لمفتاحك، ولو الرد جه مقطوع بيسأل تاني من موديل تاني، وبيفكّر أسرع، وبيظهر عدد الثواني وانت مستني.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.11.2/app-1.11.2.asar.zip",
-    "sha256": "6851f75a357255874b940d1eff7afcf01e186199afb19f1be9e052d845e330fc",
-    "size": 4160530
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.11.3/app-1.11.3.asar.zip",
+    "sha256": "308a7aa38afba5190bddc45c4b325d9bdfa7461dcd683455bf3aaa55693e1bb0",
+    "size": 4163005
   }
 }
