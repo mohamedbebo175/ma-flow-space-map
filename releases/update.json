@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.11.4",
+  "version": "1.11.5",
   "electron": "45.7.0",
-  "notes": "البرنامج أسرع: الموديل الزحمة بيتساب، والمساعد بيوصّل كل برومبت بنود لوحده، والنودات اللي بتشغّلها ورا بعض بتروح لفلو في طلب واحد، ولو نقل الصور للمجموعة وقف بتنزل واحدة واحدة.",
+  "notes": "الصور بتنزل أسرع: البرنامج بينزّل الصور واحدة واحدة على طول، والبحث عن الصور الجديدة والفاشلة بقى خطوة واحدة سريعة.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.11.4/app-1.11.4.asar.zip",
-    "sha256": "58838711de7c33bbf6f28c70923679129c4d38a8a641511fb7a603309e9e7605",
-    "size": 4164144
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.11.5/app-1.11.5.asar.zip",
+    "sha256": "3d6dffe0adf507ee19762da09c9aaf1e5e1d790ba437a00f52d256625bbcd462",
+    "size": 4164479
   }
 }
