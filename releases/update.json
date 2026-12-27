@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.11.0",
+  "version": "1.11.1",
   "electron": "45.7.0",
-  "notes": "الصور اللي ليها نفس الموديل والمقاس بتتعمل مع بعض في طلب واحد لوكيل فلو (أسرع بكتير)، وكل نود بيفضل بإعداداته، وزرار «الصور مع بعض» في الإعدادات. والتحميل بقى أسرع.",
+  "notes": "نود الصورة اللي مفيهاش برومبت بتتشال قبل الإرسال والباقي يكمّل، وجيميناي اللي المساعد بيضيفها فاضية بتاخد طلبك كتعليمات، و«ساعدني» بقى أسرع، والتحميل أسرع.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.11.0/app-1.11.0.asar.zip",
-    "sha256": "9530871e7dc84700d9af2521bfc5a106fa23a0d164a8e1587ec15e8f5c77f131",
-    "size": 4157715
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.11.1/app-1.11.1.asar.zip",
+    "sha256": "3603734dd7f6f86dc062776aacbf228227c3df5ad4ad6b0065273935f99c383d",
+    "size": 4159084
   }
 }
