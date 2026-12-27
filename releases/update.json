@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.9.2",
+  "version": "1.10.0",
   "electron": "45.7.0",
-  "notes": "1.9.2: The assistant has a character: it floats on the canvas, greets you, focuses while you type, works and waits with you while Flow generates, celebrates when it finishes, offers help when a node fails, and sleeps when the app sits idle. Click it to open the side chat, which answers in Arabic and changes the canvas only when you press Apply, with one-step undo. Scroll or two fingers on the trackpad now move the canvas in every direction; pinch or Command + scroll zooms.",
+  "notes": "1.10.0: New Gemini node writes text (for example several prompts from one picture) with your free Gemini key, no Flow credits. New Prompt List node cuts that text into prompts: its All output runs the next node once per prompt, and each prompt has its own output. New Router node passes one input on to many nodes. Before a run sends Flow more than once, one window shows the whole count first. The space builder and the side chat know the new nodes.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.9.2/app-1.9.2.asar.zip",
-    "sha256": "c44c75fc3843c9e407e673998d235932559374919b59c9eec4eb3a639564cd07",
-    "size": 4138571
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.10.0/app-1.10.0.asar.zip",
+    "sha256": "43472bf281ce7207fe74be7045dc1318ff6774c4dfabe948e69a09f2f7966e35",
+    "size": 4149995
   }
 }
