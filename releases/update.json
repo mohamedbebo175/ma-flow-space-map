@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.10.1",
+  "version": "1.10.2",
   "electron": "45.7.0",
-  "notes": "1.10.1: The Gemini node's Run button now runs Gemini and everything after it (the Prompt List and the image nodes), and Upload, Prompt List and Router have a button to run everything after them; the count window still shows before anything goes to Flow. The side chat now wires every node it adds and can add a Router. Gemini works with instructions alone. When a node stops with an error, the assistant sees the error and explains it.",
+  "notes": "1.10.2: The side chat now keeps the links it builds: it understood nodes only by their inner ids, and Gemini often names them by their labels, so every link was dropped. It also uses a stronger Gemini model while building on the canvas, and tells you under its proposal if a node would be left unconnected. Help > What's New and App Tour now open from the start screen too.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.10.1/app-1.10.1.asar.zip",
-    "sha256": "d42617316229aca228bb8aa496065b5cd8b89c9a0a7a223b8790aa6891b21357",
-    "size": 4151474
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.10.2/app-1.10.2.asar.zip",
+    "sha256": "0095943df34b7b2648b3145b2cb2508138d5bb7affc268faf88ded3bf55f70df",
+    "size": 4152954
   }
 }
