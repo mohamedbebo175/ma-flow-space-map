@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.11.5",
+  "version": "1.12.0",
   "electron": "45.7.0",
-  "notes": "الصور بتنزل أسرع: البرنامج بينزّل الصور واحدة واحدة على طول، والبحث عن الصور الجديدة والفاشلة بقى خطوة واحدة سريعة.",
+  "notes": "تحفظ أي مساحة باسم وتضيفها في أي مشروع جديد، والبرنامج يسألك تحفظ البناء بس ولا ومعاه الشغل اللي طلع. وزرار «اشرح النود الجديده» يبني قدامك ١١ مثال لجيميناي وقائمة البرومبتات والراوتر ويشغّلهم بجد من غير ما يلمس شغلك.",
   "package": {
-    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.11.5/app-1.11.5.asar.zip",
-    "sha256": "3d6dffe0adf507ee19762da09c9aaf1e5e1d790ba437a00f52d256625bbcd462",
-    "size": 4164479
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/main/releases/1.12.0/app-1.12.0.asar.zip",
+    "sha256": "87fbd807589329c9bd1e4c9f669b93266fbc361afe5cea8cef8a11f29bc0116f",
+    "size": 4183720
   }
 }
