@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "version": "2.0.3",
+  "electron": "45.7.0",
+  "notes": {
+    "en": [
+      "The app updates itself: when a new version is out, one press puts it in place.",
+      "Images reach Flow sooner."
+    ],
+    "ar": [
+      "البرنامج بيحدّث نفسه: لما تنزل نسخة جديدة، دوسة واحدة وتتركب.",
+      "الصورة بتوصل لفلو أسرع."
+    ]
+  },
+  "package": {
+    "url": "https://raw.githubusercontent.com/mohamedbebo175/ma-flow-space-map/version-2/packages/2.0.3/app.asar.zip",
+    "size": 2397621,
+    "sha256": "a0c05b140a5c3d4b712ef2b1069dc46c27320fbbc3d035e4f281f820328e4c85"
+  }
+}

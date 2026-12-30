@@ -1,0 +1,5 @@
+Hagrid
+
+The app shows its text in Hagrid, a commercial typeface by Zetafonts (www.zetafonts.com). Hagrid is not open source, and
+it is not covered by the licences of the other parts of this app. All rights in the typeface belong to Zetafonts. Nothing
+here gives you a licence to the font: please do not take it out of the app or use it anywhere else.
